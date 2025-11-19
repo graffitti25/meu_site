@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<body>
+
+    <h1>JavaScript Interno</h1>
+
+    <label for="nome">Digite seu nome:</label>
+    <input id="nome" type="text" placeholder="Seu nome aqui">
+
+    <button id="btn-ok">OK</button>
+
+    <script>
+
+        function mostrarNome() {
+            const nomeDigitado = document.getElementById("nome").value.trim();
+            alert(nomeDigitado || "Nenhum nome informado");
+        }
+
+        
+        document.getElementById("btn-ok").addEventListener("click", mostrarNome);
+    </script>
+
+</body>
+</html>
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <title>Versão Externa - Campo Nome</title>
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <h1>JavaScript Externo</h1>
+
+    <label for="nome">Digite seu nome:</label>
+    <input id="nome" type="text" placeholder="Seu nome aqui">
+
+    <button id="btn-ok">OK</button>
+
+</body>
+</html>
